@@ -1,0 +1,3 @@
+display_name: Amazon Listing Optimizer
+short_description: Create and optimize Amazon listings, A+ content, backend terms, images, and search coverage.
+default_prompt: Optimize this Amazon listing using product, keyword, VOC, and ads evidence.

@@ -1,0 +1,23 @@
+﻿Keyword,Priority,Listing_Surface,Recommended_Copy_Use,Rationale,Risk_Level
+sleep headphones,Core,"Title; Bullet 1; Description","Use prominently as core product identity","Highest-volume direct term from ads and Sorftime natural exposure",Low
+sleep mask headphones,Core,"Bullet 3; Description","Use once or twice naturally","Strong compound term with Page 1 exposure",Low
+bluetooth sleep mask,Core,"Title; Bullet 1; Description","Use early in title and first bullet","Page 1 exposure and core ad term",Low
+sleeping headphones,Core,"Bullet 5; Backend","Use as secondary wording","Strong volume; natural exposure present",Low
+headband headphones,Core,"Bullet 4; Backend","Use as shape descriptor","Relevant but can drift into sports/children use",Medium
+sleep headphones headband,Core,"Backend; Image 3 rationale","Avoid front-end awkward phrasing","Competitor ad evidence supports testing",Low
+sleep mask bluetooth,Core,"Backend; ads","Avoid title because word order is awkward","Page 1 exposure but better as backend/ad exact",Low
+3d sleep headphones,Core,"Title; Bullet 2","Use to support differentiator","Highly relevant product-specific ad addition",Low
+bluetooth eye mask,Secondary,"Bullet 4; Backend optional","Use sparingly","Relevant secondary phrase with exposure",Low
+blackout eye mask,Secondary,"Bullet 2; Image 2","Use as conversion feature","Matches product value and search exposure",Low
+blackout sleep mask,Secondary,"Bullet 2; Backend","Use if backend has space","Long-tail blackout phrase",Low
+sleep headphones mask,Secondary,"Bullet 3; Backend","Use once naturally","Competitor ad phrase addition",Low
+sleep headphones sleep mask,Secondary,"Backend only","Do not force into front-end copy","Useful ad phrase but clunky",Medium
+sleep masks with bluetooth headphones,Secondary,"Backend only","Do not force into front-end copy","Long-tail ad phrase; grammar is awkward",Medium
+sleep earphones,Risky,"Ads only / controlled test","Do not use in listing copy","Can imply in-ear product form",High
+sleep earbuds,Prohibited,"Do not use","Exclude from listing/backend","Wrong form factor",High
+kids headphones,Prohibited,"Do not use","Exclude from listing/backend","Wrong audience",High
+steam eye mask,Prohibited,"Do not use","Exclude from listing/backend","Wrong feature/product type",High
+heated eye mask,Prohibited,"Do not use","Exclude from listing/backend","Wrong feature/product type",High
+weighted eye mask,Prohibited,"Do not use","Exclude from listing/backend","Wrong feature/product type",High
+under pillow speaker,Prohibited,"Do not use","Exclude from listing/backend","Wrong product type",High
+musicozy,Prohibited,"Do not use","Exclude from listing/backend","Competitor brand",High
